@@ -4,7 +4,7 @@ Flypix Agent connects cameras and watched export folders on Windows or macOS to
 Flypix Cloud. Configure and monitor the computer from:
 
 ```text
-https://flypix.app/dashboard/agents
+https://www.flypix.app/dashboard/agents
 ```
 
 ## Download
@@ -53,7 +53,7 @@ asks the user to approve installation.
 - Update signing keys and source code are not stored in this distribution
   repository.
 
-For support, visit [flypix.app](https://flypix.app).
+For support, visit [flypix.app](https://www.flypix.app).
 
 ---
 
@@ -62,7 +62,7 @@ For support, visit [flypix.app](https://flypix.app).
 Flypix Agent ใช้เชื่อมกล้องและโฟลเดอร์ส่งออกภาพบน Windows หรือ macOS เข้ากับ
 Flypix Cloud หลังติดตั้ง ระบบจะเปิด Browser เพื่อเชื่อมเครื่องกับบัญชี Flypix
 และสามารถตั้งค่าจากหน้า
-[Flypix Agents](https://flypix.app/dashboard/agents) ได้โดยตรง
+[Flypix Agents](https://www.flypix.app/dashboard/agents) ได้โดยตรง
 
 Repository นี้ใช้สำหรับเผยแพร่ไฟล์ติดตั้งและระบบ Auto Update เท่านั้น
 ไม่มี Source Code ของ Flypix Agent
